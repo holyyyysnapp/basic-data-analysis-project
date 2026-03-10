@@ -1,18 +1,20 @@
 # Sales Data Analysis
 
+## Objective
+Analyze product sales and calculate total revenue.
+
 ## Dataset
-This dataset contains product sales information.
+The dataset contains product name, price, and quantity sold.
 
-Columns:
-- product
-- price
-- quantity
+## Analysis
+Revenue per product was calculated using:
 
-## Goal
-Calculate the total revenue of the store.
+revenue = price × quantity
 
-## Method
-Used Python with pandas to analyze the dataset.
+## Results
+The analysis shows which product generates the most revenue.
 
-## Result
-Total revenue was calculated successfully.
+## Tools Used
+- Python
+- pandas
+- matplotlib
